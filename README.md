@@ -1,5 +1,5 @@
 # YoungKi Lee
-
+* **Email:** leeygph@ajou.ac.kr
 * **M.S. Student** in Department of Artificial Intelligence, Ajou University, Republic of Korea
 * **Member of OR Lab** (Advisor: [Prof. Seulgi Joung](https://sgjoung.github.io))
 
